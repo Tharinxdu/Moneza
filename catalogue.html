@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catalogue Download | Hospitality Supply Co.</title>
+  <meta name="description" content="View our current hospitality product catalogue or request the latest updated version." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Catalogue Download</h1>
+      <div class="crumbs"><a href="index.html">Home</a> &nbsp;/&nbsp; Catalogue</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split">
+      <div class="reveal">
+        <h2>View Our Current Catalogue</h2>
+
+        <p class="catalogue-intro">
+          Explore our current product catalogue for hospitality, hotel, restaurant, kitchen, housekeeping, furniture, event and facility supply items.
+        </p>
+
+        <div class="catalogue-card">
+          <h3>Current Product Catalogue</h3>
+          <p>
+            You can view our current catalogue as a PDF. Please note that product availability, pricing, specifications and catalogue content may change from time to time.
+          </p>
+
+          <a 
+            href="assets/catalogues/moneza only pictures.pdf" 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="btn btn-primary"
+            aria-label="Open current catalogue PDF in a new tab">
+            View Current Catalogue
+          </a>
+        </div>
+
+        <div class="catalogue-disclaimer">
+          <strong>Important Notice:</strong>
+          This catalogue is provided for general reference only and may not reflect the latest product availability, pricing, specifications or new additions. For the most updated catalogue, availability confirmation and quotation details, please submit a request or contact us directly.
+        </div>
+
+        <a 
+          href="#" 
+          onclick="window.open('https://wa.me/'+SITE.contact.whatsapp+'?text='+encodeURIComponent('Hello, please share your latest catalogue.'),'_blank');return false;" 
+          class="btn btn-dark catalogue-whatsapp">
+          WhatsApp for Latest Catalogue
+        </a>
+      </div>
+
+      <form id="catalogueForm" class="form reveal" novalidate>
+        <div class="form-row">
+          <div class="form-field">
+            <label>Name</label>
+            <input type="text" name="name" required />
+            <span class="error"></span>
+          </div>
+
+          <div class="form-field">
+            <label>Business Name</label>
+            <input type="text" name="business" required />
+            <span class="error"></span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label>Phone Number</label>
+            <input type="tel" name="phone" required />
+            <span class="error"></span>
+          </div>
+
+          <div class="form-field">
+            <label>Email</label>
+            <input type="email" name="email" required />
+            <span class="error"></span>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label>Product Interest</label>
+          <select name="interest" required>
+            <option value="">Select a category</option>
+            <option>Hotel Room Supplies</option>
+            <option>Restaurant & Buffet Equipment</option>
+            <option>Commercial Kitchen Equipment</option>
+            <option>Housekeeping Supplies</option>
+            <option>Furniture & Event Supplies</option>
+            <option>Signage & Facility Items</option>
+          </select>
+          <span class="error"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Request Latest Catalogue</button>
+        <p class="form-message"></p>
+      </form>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
